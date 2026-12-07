@@ -1,0 +1,16 @@
+Dynamic abstract placement experiment; not an exact replication of IEEE baselines
+30 hosts, capacity 8, 240 jobs, 240-minute horizon, 30 matched seeds
+Powered-off empty hosts; no boot delays or migrations; perfect knowledge of actual departures only for simulator event processing
+policy,error,energy_Wh,exposure,acceptance,avg_active_hosts
+SECURE_BEST_FIT,0.00,11385.01,0.0000,1.0000,12.40
+SECURE_BALANCED,0.00,22188.63,0.0000,1.0000,27.83
+NO_LIFETIME,0.00,11385.01,0.0000,1.0000,12.40
+LIFETIME_AWARE,0.00,11083.91,0.0000,1.0000,11.97
+SECURE_BEST_FIT,0.25,11385.01,0.0000,1.0000,12.40
+SECURE_BALANCED,0.25,22188.63,0.0000,1.0000,27.83
+NO_LIFETIME,0.25,11385.01,0.0000,1.0000,12.40
+LIFETIME_AWARE,0.25,11223.42,0.0000,1.0000,12.16
+SECURE_BEST_FIT,0.50,11385.01,0.0000,1.0000,12.40
+SECURE_BALANCED,0.50,22188.63,0.0000,1.0000,27.83
+NO_LIFETIME,0.50,11385.01,0.0000,1.0000,12.40
+LIFETIME_AWARE,0.50,11230.33,0.0000,1.0000,12.17
